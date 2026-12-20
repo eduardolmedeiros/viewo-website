@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Support — Viewo</title>
-  <meta name="description" content="Get help with Viewo, the M3U player for iPhone and iPad." />
-  <meta name="theme-color" content="#0D1321" />
+  <meta name="description" content="Get help with Viewo on iPhone, iPad, and Apple TV, and compare the planned Free and Pro features." />
+  <meta name="theme-color" content="#10121b" />
   <link rel="icon" type="image/png" href="../assets/img/app-icon.png" />
   <link rel="apple-touch-icon" href="../assets/img/app-icon.png" />
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -20,105 +20,172 @@
         <img class="brand__logo" src="../assets/img/logo-dark-background.svg" alt="" width="585" height="153" />
       </a>
 
-      <nav class="nav__links" aria-label="Support">
-        <a href="./">Support</a>
-        <a href="../privacy/">Privacy</a>
-        <a href="../licenses/">Licenses</a>
-        <a href="../">Home</a>
+      <nav class="nav__links" aria-label="Primary">
+	<a href="../#top">Home</a>
+	<a href="../support/" aria-current="page">Support</a>
+	<a href="../privacy/">Privacy</a>
+	<a href="../licenses/">Licenses</a>
       </nav>
-
-      <a class="nav__cta" href="mailto:viewo.support@emedeiros.me">Email us</a>
+      <a class="nav__cta" href="../#download">Launch info <span aria-hidden="true">↓</span></a>
     </div>
   </header>
 
-  <main id="main" class="legal wrap">
-    <p class="eyebrow">Support</p>
-    <h1>Get help with Viewo</h1>
-    <p class="legal__meta">
-      Viewo for iPhone and iPad · English support
-    </p>
+  <main id="main" class="legal wrap support">
+    <header class="support-intro">
+      <h1>Viewo Support</h1>
+      <p>Help for iPhone, iPad, and Apple TV</p>
+      <nav aria-label="Support topics">
+	<a href="#free-vs-pro">Compare plans</a>
+	<a href="#questions">Common questions</a>
+	<a href="#contact">Contact support</a>
+      </nav>
+    </header>
 
-    <p>
-      Viewo is a player for M3U playlists. It does not provide channels, playlists,
-      subscriptions, or media content. If you need help, include your app version, device
-      model, iOS version, and the steps that led to the issue. Do not send passwords,
-      private playlist URLs, or payment information.
-    </p>
+    <section id="free-vs-pro" aria-labelledby="plans-heading">
+      <h2 id="plans-heading">Free vs. Viewo Pro</h2>
+      <p>At launch, you’ll be able to play one playlist per device for free. A one-time purchase unlocks Pro.</p>
+      <div class="comparison">
+	<table aria-labelledby="plans-heading">
+	  <colgroup><col class="feature-column" /><col /><col class="pro-column" /></colgroup>
+	  <thead>
+	    <tr>
+	      <th scope="col">Feature</th>
+	      <th scope="col">Free</th>
+	      <th scope="col">Viewo <span class="pro-label">Pro</span></th>
+	    </tr>
+	  </thead>
+	  <tbody>
+	    <tr class="category">
+	      <th colspan="3" scope="rowgroup">
+		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5H3z M3 15h18 M3 20h12" /></svg>
+		Playlists &amp; organization
+	      </th>
+	    </tr>
+	    <tr>
+	      <th scope="row">Playlists</th>
+	      <td>1 per device</td>
+	      <td>Unlimited</td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Hide channels</th>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Hide categories</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Sync playlists via iCloud</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	  </tbody>
+	  <tbody>
+	    <tr class="category">
+	      <th colspan="3" scope="rowgroup">
+		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M10 8l6 4-6 4z" /></svg>
+		Playback &amp; live TV
+	      </th>
+	    </tr>
+	    <tr>
+	      <th scope="row">Full playback</th>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Resume playback</th>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Autoplay next episode</th>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Current program info</th>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Full XMLTV guide</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Multi-View</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	  </tbody>
+	  <tbody>
+	    <tr class="category">
+	      <th colspan="3" scope="rowgroup">
+		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5m5 0h8M3 17h10m5 0h3 M8 4v6m10 4v6" /></svg>
+		Personalization
+	      </th>
+	    </tr>
+	    <tr>
+	      <th scope="row">Search, favorites &amp; recents</th>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Widgets on iPhone and iPad</th>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	    </tr>
+	    <tr>
+	      <th scope="row">Themes</th>
+	      <td>Viewo</td>
+	      <td>All themes</td>
+	    </tr>
+	  </tbody>
+	</table>
+      </div>
+      <p class="comparison-note">Bring your own M3U playlist or Xtream Codes account. Both plans require your own content.</p>
+    </section>
 
-    <div class="legal__card">
-      <p>
-        <strong>Contact:</strong>
-        <a href="mailto:viewo.support@emedeiros.me">viewo.support@emedeiros.me</a><br />
-        We usually reply within a few business days.
-      </p>
-    </div>
+    <section id="questions" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Common questions</h2>
+      <details>
+	<summary>How do I add a playlist?</summary>
+	<p>Open your playlists and choose the add option. Paste an M3U or M3U8 URL, or choose Xtream Codes and enter your provider details. On iPhone and iPad, you can also import from Files or use the share sheet. On Apple TV, you can import a playlist by scanning the QR code shown in Viewo.</p>
+      </details>
+      <details>
+	<summary>Why does a channel not play?</summary>
+	<p>The source may be offline, geo-restricted, using an unsupported format, or requiring a different URL. Try the stream in another player. Viewo uses AVPlayer for HLS/MP4 and MobileVLCKit for formats such as RTSP and MPEG-TS. Some providers block playback outside their own apps.</p>
+      </details>
+      <details>
+	<summary>Why is the guide empty?</summary>
+	<p>The playlist may not include an XMLTV guide URL. Add one in the playlist editor, or set a default guide URL in Settings → Program Guide. Guide data must match the channel IDs or names in your playlist. The full guide screen is planned for Viewo Pro.</p>
+      </details>
+      <details>
+	<summary>Does Viewo include channels?</summary>
+	<p>No. Viewo ships with no content. You must provide a source you are legally allowed to access. Viewo cannot help you find or obtain playlists.</p>
+      </details>
+      <details>
+	<summary>How does iCloud sync work?</summary>
+	<p>iCloud playlist sync is planned as an optional Viewo Pro feature. Enable it in Settings → Sync. Playlist metadata syncs through your private iCloud account; imported files stay on your device. You need to be signed in to iCloud and have iCloud Drive/key-value storage available.</p>
+      </details>
+      <details>
+	<summary>How do I remove my data?</summary>
+	<p>Delete individual lists in the app, clear the app's data, or uninstall Viewo. If you enabled iCloud sync, turn it off and remove the app's iCloud data through your Apple ID settings. See the <a href="../privacy/">Privacy Policy</a> for details.</p>
+      </details>
+      <details>
+	<summary>Is there a beta or TestFlight build?</summary>
+	<p>Beta invitations are managed through TestFlight. If you were invited, install the TestFlight app from Apple and accept the invitation. TestFlight availability may change during development.</p>
+      </details>
+    </section>
 
-    <h2>Common questions</h2>
-    <div class="legal__faq">
-      <article>
-        <h3>How do I add a playlist?</h3>
-        <p>
-          Open the Lists tab, tap the add button, and choose Add List URL. Paste an M3U or
-          M3U8 URL and save. You can also import a playlist file from Files or share a link
-          or file to Viewo from another app.
-        </p>
-      </article>
-
-      <article>
-        <h3>Why does a channel not play?</h3>
-        <p>
-          The source may be offline, geo-restricted, using an unsupported format, or
-          requiring a different URL. Try the stream in another player. Viewo uses AVPlayer
-          for HLS/MP4 and MobileVLCKit for formats such as RTSP and MPEG-TS. Some providers
-          block playback outside their own apps.
-        </p>
-      </article>
-
-      <article>
-        <h3>Why is the guide empty?</h3>
-        <p>
-          The playlist may not include an XMLTV guide URL. Add one in the playlist editor,
-          or set a default guide URL in Settings → Program Guide. Guide data must match the
-          channel IDs or names in your playlist.
-        </p>
-      </article>
-
-      <article>
-        <h3>Does Viewo include channels?</h3>
-        <p>
-          No. Viewo ships with no content. You must provide a source you are legally allowed
-          to access. Viewo cannot help you find or obtain playlists.
-        </p>
-      </article>
-
-      <article>
-        <h3>How does iCloud sync work?</h3>
-        <p>
-          iCloud sync is optional. Enable it in Settings → Sync. Playlist metadata syncs
-          through your private iCloud account; imported files stay on your device. You need
-          to be signed in to iCloud and have iCloud Drive/key-value storage available.
-        </p>
-      </article>
-
-      <article>
-        <h3>How do I remove my data?</h3>
-        <p>
-          Delete individual lists in the app, clear the app's data, or uninstall Viewo. If
-          you enabled iCloud sync, turn it off and remove the app's iCloud data through your
-          Apple ID settings. See the
-          <a href="../privacy/">Privacy Policy</a> for details.
-        </p>
-      </article>
-
-      <article>
-        <h3>Is there a beta or TestFlight build?</h3>
-        <p>
-          Beta invitations are managed through TestFlight. If you were invited, install the
-          TestFlight app from Apple and accept the invitation. TestFlight availability may
-          change during development.
-        </p>
-      </article>
-    </div>
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact support</h2>
+      <p>Tell us your device model, system version, Viewo version, and what happened. Leave out passwords, private playlist URLs, and payment details.</p>
+      <a class="text-link" href="mailto:viewo.support@emedeiros.me">viewo.support@emedeiros.me</a>
+      <p>We usually reply in English within a few business days.</p>
+    </section>
 
     <h2>Privacy</h2>
     <p>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Viewo — Your playlist, live.</title>
   <meta name="description" content="Viewo plays the M3U playlists you already have on iPhone, iPad, and Apple TV. No account, no bundled channels, no clutter." />
-  <meta name="theme-color" content="#0D1321" />
+  <meta name="theme-color" content="#10121b" />
   <link rel="canonical" href="https://viewo.emedeiros.me/" />
 
   <meta property="og:title" content="Viewo — Your playlist, live." />
@@ -26,258 +26,186 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="nav" data-reveal>
+  <header class="nav">
     <div class="nav__inner">
       <a class="brand" href="#top" aria-label="Viewo home">
-        <img class="brand__logo" src="assets/img/logo-dark-background.svg" alt="" width="585" height="153" />
+	<img class="brand__logo" src="assets/img/logo-dark-background.svg" alt="" width="585" height="153" />
       </a>
-
       <nav class="nav__links" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#your-source">How it works</a>
-        <a href="#privacy">Privacy</a>
+	<a href="#top" aria-current="page">Home</a>
+	<a href="support/">Support</a>
+	<a href="privacy/">Privacy</a>
+	<a href="licenses/">Licenses</a>
       </nav>
-
-      <a class="nav__cta" href="#download">January 2027</a>
+      <a class="nav__cta" href="#download">Launch info <span aria-hidden="true">↓</span></a>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero" id="top">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="hero__inner">
-        <div class="hero__copy" data-reveal>
-          <p class="eyebrow">A universal app for iOS, iPadOS, macOS &amp; tvOS</p>
-          <h1 class="hero__title">Your playlist,<br />live.</h1>
-          <p class="hero__subtitle">
-            Viewo plays the M3U playlists you already have.
-            No account, no bundled channels, no clutter.
-          </p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#features">Explore features</a>
-            <a class="btn btn--ghost" href="#your-source">How it works</a>
-          </div>
-          <p class="hero__note">Currently in closed beta · Planned launch: January 2027</p>
-        </div>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__inner">
+	<div class="hero__copy">
+	  <p class="eyebrow">IPTV player for Apple devices</p>
+	  <h1 id="hero-title">Your playlist,<br /><em>live.</em></h1>
+	  <p>Open an M3U playlist or sign in with Xtream Codes to watch live TV, movies, and series on iPhone, iPad, and Apple TV.</p>
+	  <div class="hero__actions">
+	    <a class="button" href="#features">Explore features <span aria-hidden="true">↓</span></a>
+	    <a class="text-link" href="#your-source">How it works <span aria-hidden="true">↗</span></a>
+	  </div>
+	</div>
 
-        <div class="hero__device" data-reveal>
-          <div class="phone" aria-hidden="true">
-            <div class="phone__screen">
-              <div class="phone__island"></div>
-              <div class="phone__content">
-                <img class="phone__icon" src="assets/img/app-icon.png" alt="" width="76" height="76" />
-                <span class="phone__app">Viewo</span>
-                <span class="phone__tag">Your playlist, live</span>
-                <div class="phone__rows">
-                  <div class="phone__row"><i></i><span></span></div>
-                  <div class="phone__row"><i></i><span></span></div>
-                  <div class="phone__row"><i></i><span></span></div>
-                </div>
-              </div>
-            </div>
-            <div class="phone__side phone__side--left"></div>
-            <div class="phone__side phone__side--right"></div>
-          </div>
-        </div>
+	<section class="hero-gallery" aria-label="Viewo on Apple TV and iPhone">
+	  <ul class="hero-gallery__track" id="hero-screens" tabindex="0" aria-label="Viewo screenshots">
+	    <li>
+	      <figure class="hero-gallery__devices">
+		<div class="device-frame--tv">
+		  <img src="assets/img/viewo-home.jpg" alt="Home on Apple TV with a featured title and Continue Watching" width="2200" height="1237" fetchpriority="high" />
+		</div>
+		<div class="device-frame--phone">
+		  <img src="assets/img/viewo-iphone-home.jpg" alt="Home on iPhone with recent playlists" width="729" height="1600" />
+		</div>
+		<figcaption class="hero-gallery__caption">Home on Apple TV and iPhone</figcaption>
+	      </figure>
+	    </li>
+	    <li>
+	      <figure class="hero-gallery__devices">
+		<div class="device-frame--tv">
+		  <img src="assets/img/viewo-multiview.jpg" alt="Four streams in a grid on Apple TV" width="2200" height="1237" loading="lazy" decoding="async" />
+		</div>
+		<div class="device-frame--phone">
+		  <img src="assets/img/viewo-iphone-multiview.jpg" alt="Four streams stacked on iPhone" width="729" height="1600" loading="lazy" decoding="async" />
+		</div>
+		<figcaption class="hero-gallery__caption">Multi-View on Apple TV and iPhone</figcaption>
+	      </figure>
+	    </li>
+	    <li>
+	      <figure class="hero-gallery__devices">
+		<div class="device-frame--tv">
+		  <img src="assets/img/viewo-tv-guide.jpg" alt="Program guide with channels listed alongside the timeline on Apple TV" width="2200" height="1237" loading="lazy" decoding="async" />
+		</div>
+		<div class="device-frame--phone">
+		  <img src="assets/img/viewo-guide.jpg" alt="Program guide with the channel timeline on iPhone" width="736" height="1600" loading="lazy" decoding="async" />
+		</div>
+		<figcaption class="hero-gallery__caption">Program guide on Apple TV and iPhone</figcaption>
+	      </figure>
+	    </li>
+	  </ul>
+	  <div class="hero-gallery__controls" role="group" aria-label="Choose a feature" hidden>
+	    <button type="button" aria-controls="hero-screens">Home</button>
+	    <button type="button" aria-controls="hero-screens">Multi-View</button>
+	    <button type="button" aria-controls="hero-screens">Program guide</button>
+	  </div>
+	</section>
+
+	<ul class="platforms" aria-label="Supported devices">
+	  <li>
+	    <svg viewBox="0 0 40 32" aria-hidden="true" focusable="false"><rect x="13" y="3" width="14" height="26" rx="3" /><path d="M18 7h4" /></svg>
+	    <span>iPhone</span>
+	  </li>
+	  <li>
+	    <svg viewBox="0 0 40 32" aria-hidden="true" focusable="false"><rect x="9.5" y="2.5" width="21" height="27" rx="3" /><path d="M20 6h.01" /></svg>
+	    <span>iPad</span>
+	  </li>
+	  <li>
+	    <svg viewBox="0 0 40 32" aria-hidden="true" focusable="false"><rect x="3" y="4" width="34" height="21" rx="3" /><path d="M20 25v4m-7 0h14" /></svg>
+	    <span>Apple TV</span>
+	  </li>
+	</ul>
       </div>
     </section>
 
-    <!-- Features -->
-    <section class="features" id="features">
-      <div class="wrap">
-        <header class="section-head" data-reveal>
-          <p class="eyebrow">Features</p>
-          <h2 class="section-title">Built for people who already have a playlist.</h2>
-          <p class="section-lede">A flexible player for live TV, on-demand libraries, and the playlists you already use.</p>
-        </header>
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <div class="section-heading">
+	<p class="eyebrow">Features</p>
+	<h2 id="features-title">From what’s on<br />to what’s next.</h2>
+      </div>
 
-        <div class="grid">
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><path d="M3 14h18M3 18h18"/></svg>
-            </span>
-            <h3 class="card__title">Any M3U list</h3>
-            <p class="card__text">Add a playlist from a URL, the Files app, or the share sheet. Keep as many as you need.</p>
-          </article>
+      <div class="feature-grid">
+	<article class="feature feature--multi">
+	  <div class="feature__copy">
+	    <h3><svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z" /></svg> Four channels at once <span class="pro-label">Pro</span></h3>
+	    <p>Watch up to four streams together, pick which one you hear, and expand any stream to full screen.</p>
+	  </div>
+	  <div class="device-frame--tv">
+	    <img src="assets/img/viewo-multiview.jpg" alt="Viewo multiview with four sample streams playing in a grid" width="2200" height="1237" loading="lazy" />
+	  </div>
+	</article>
+	<article class="feature feature--playback">
+	  <div class="feature__copy">
+	    <h3><svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10a8 8 0 1 1 1.8 7.3 M4 5v5h5 M12 8v4l3 2" /></svg> Pick up where you left off</h3>
+	    <p>Resume a movie or episode from where you stopped. Browse by season and skip forward or back during playback.</p>
+	  </div>
+	  <div class="device-frame--phone device-frame--landscape">
+	    <img src="assets/img/viewo-iphone-player.jpg" alt="Viewo’s landscape player on iPhone with a progress bar and skip controls" width="1650" height="759" loading="lazy" decoding="async" />
+	  </div>
+	</article>
+      </div>
 
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/><path d="M7 3v4M17 3v4"/></svg></span>
-            <h3 class="card__title">M3U and Xtream Codes</h3>
-            <p class="card__text">Connect with an M3U playlist or Xtream Codes account. Your provider credentials stay securely on your device.</p>
-          </article>
+      <section class="plans" aria-labelledby="plans-title">
+	<h3 id="plans-title">Planned for launch</h3>
+	<div class="plans__grid">
+	  <div class="plan">
+	    <h4>Free</h4>
+	    <p>One playlist per device, full playback, search, favorites, recents, and widgets.</p>
+	  </div>
+	  <div class="plan">
+	    <h4>Viewo Pro <span>One-time purchase</span></h4>
+	    <p>Unlimited playlists, category hiding, the full program guide, Multi-View, iCloud sync, and additional themes.</p>
+	  </div>
+	</div>
+	<a class="text-link" href="support/#free-vs-pro">Compare Free and Pro <span aria-hidden="true">↗</span></a>
+      </section>
 
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
-            </span>
-            <h3 class="card__title">Find a channel fast</h3>
-            <p class="card__text">Search by name, jump back to recents, and save favorites so your usual channels are always close.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg></span>
-            <h3 class="card__title">A guide to what's on</h3>
-            <p class="card__text">Browse an XMLTV program guide with a live timeline, current and upcoming shows, group filters, and search.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>
-            </span>
-            <h3 class="card__title">Filter by group</h3>
-            <p class="card__text">Show one channel group at a time, or search across all of them.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-            </span>
-            <h3 class="card__title">Pick your layout</h3>
-            <p class="card__text">List, grid, carousel, or posters, with three density options. Each playlist keeps its own.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>
-            </span>
-            <h3 class="card__title">On-demand too</h3>
-            <p class="card__text">Browse by season and episode, skip in set intervals, and resume where you stopped.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="11" cy="18" r="1"/></svg></span>
-            <h3 class="card__title">Keep playlists fresh</h3>
-            <p class="card__text">Set remote playlists to refresh automatically, choose an interval, and limit refreshes to Wi-Fi.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>
-            </span>
-            <h3 class="card__title">Preview before you commit</h3>
-            <p class="card__text">See a channel play muted as you browse, without leaving the list.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 8.5v7l6-3.5z" fill="currentColor" stroke="none"/></svg>
-            </span>
-            <h3 class="card__title">Handles the hard formats</h3>
-            <p class="card__text">Plays HLS and MP4 natively, with VLC fallback for RTSP, RTMP, MPEG-TS, and more.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            </span>
-            <h3 class="card__title">A real program guide</h3>
-            <p class="card__text">See what's on now and next, with channel list, group filters, and search.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/></svg>
-            </span>
-            <h3 class="card__title">Four channels at once</h3>
-            <p class="card__text">On iPhone and iPad, watch up to four in a grid, choose which one you hear, and expand any to full screen.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="13" height="16" rx="3"/><path d="M8 7h4M8 10.5h6M8 14h5"/><path d="M18.5 12.5 16 15l-1-1"/></svg>
-            </span>
-            <h3 class="card__title">Keep it playing</h3>
-            <p class="card__text">On iPhone and iPad, supported streams offer AirPlay, Picture in Picture, Lock Screen controls, and background audio.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M4 12h2M18 12h2M12 4v2M12 18v2"/></svg>
-            </span>
-            <h3 class="card__title">Sync and share</h3>
-            <p class="card__text">Turn on optional iCloud playlist sync. Share a playlist on iPhone and iPad, or scan a QR code to import it on Apple TV.</p>
-          </article>
-
-          <article class="card" data-reveal>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h8M16 6h4M4 12h2M10 12h10M4 18h8M16 18h4"/><circle cx="14" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></svg>
-            </span>
-            <h3 class="card__title">Make it look right</h3>
-            <p class="card__text">Light, dark, or automatic, plus themes, dock styles, and English, Dutch, or Portuguese.</p>
-          </article>
-        </div>
+      <div class="details-grid">
+	<article><h3><svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20s-8-4.8-8-10a4.5 4.5 0 0 1 8-2.8 4.5 4.5 0 0 1 8 2.8c0 5.2-8 10-8 10z" /></svg> Find your favorites</h3><p>Search across groups, save favorites, jump back to recents, and preview channels as you browse.</p></article>
+	<article><h3><svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v14H4z M10 9l5 3-5 3z" /></svg> Play more formats</h3><p>Play HLS and MP4 natively, with VLC fallback for formats including RTSP, RTMP, and MPEG-TS.</p></article>
+	<article><h3><svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h18v16H3z M3 9h18 M9 9v11" /></svg> Watch your way</h3><p>Choose a list, grid, carousel, or poster layout per playlist. On iPhone and iPad, supported streams offer AirPlay, Picture in Picture, Lock Screen controls, and background audio.</p></article>
+	<article><h3><svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 5v5h-5 M4 19v-5h5 M5 9a7.5 7.5 0 0 1 12.5-3L20 9 M4 15l2.5 3A7.5 7.5 0 0 0 19 15" /></svg> Keep playlists current</h3><p>Schedule remote refreshes, restrict them to Wi-Fi, or import on Apple TV with a QR code. Viewo Pro adds optional iCloud playlist sync.</p></article>
+	<article><h3><svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h5 M13 6h7 M9 4v4 M4 12h10 M18 12h2 M14 10v4 M4 18h3 M11 18h9 M7 16v4" /></svg> Make it yours</h3><p>Set the appearance, dock style, and display density to suit how you browse. Viewo Pro unlocks additional themes.</p></article>
       </div>
     </section>
 
-    <!-- Bring your own source -->
-    <section class="source" id="your-source">
-      <div class="wrap">
-        <div class="source__panel" data-reveal>
-          <div class="source__copy">
-            <p class="eyebrow">Bring your own source</p>
-            <h2 class="section-title">No channels included. On purpose.</h2>
-            <p class="section-lede">
-              Viewo is a player, not a service. Add the M3U playlists you already
-              pay for or host yourself, and Viewo takes care of parsing, the guide,
-              favorites, and playback.
-            </p>
-          </div>
-          <ul class="source__steps">
-            <li><span class="step">1</span> Paste your M3U link or open a file</li>
-            <li><span class="step">2</span> Add it from a URL, Files, or the share sheet</li>
-            <li><span class="step">3</span> Pick a channel and press play</li>
-          </ul>
-        </div>
+    <section class="section source" id="your-source" aria-labelledby="source-title">
+      <div class="wrap source__inner">
+	<div class="section-heading">
+	  <p class="eyebrow">How it works</p>
+	  <h2 id="source-title">Start with<br />your own source.</h2>
+	  <p>Viewo plays the content you add. Use a playlist you host or a source from your provider.</p>
+	</div>
+	<ol class="steps">
+	  <li><div><h3>Add a source</h3><p>Paste an M3U URL, import a file, or enter your Xtream Codes provider details.</p></div></li>
+	  <li><div><h3>Set up your guide</h3><p>Add an XMLTV source if your provider offers one.</p></div></li>
+	  <li><div><h3>Press play</h3><p>Pick a live channel, movie, or episode from your library.</p></div></li>
+	</ol>
       </div>
     </section>
 
-    <!-- Privacy -->
-    <section class="privacy" id="privacy">
-      <div class="wrap">
-        <header class="section-head" data-reveal>
-          <p class="eyebrow">Privacy</p>
-          <h2 class="section-title">Your data stays on your device.</h2>
-          <p class="section-lede">No accounts, no analytics, no tracking.</p>
-        </header>
-
-        <div class="privacy__grid" data-reveal>
-          <div class="privacy__item">
-            <h3>No analytics</h3>
-            <p>Viewo doesn't collect usage data. What you watch is never reported back to us.</p>
-          </div>
-          <div class="privacy__item">
-            <h3>Stays on device</h3>
-            <p>Playlists and guide data live locally. They're only sent to the sources you configure.</p>
-          </div>
-          <div class="privacy__item">
-            <h3>Sync only if you want it</h3>
-            <p>iCloud sync is opt-in and runs through your own account. Nothing passes through Viewo.</p>
-          </div>
-        </div>
-        <p class="section-lede"><a href="privacy/">Read the full Privacy Policy</a></p>
+    <section class="section wrap" id="privacy" aria-labelledby="privacy-title">
+      <div class="privacy-panel">
+	<div class="section-heading">
+	  <p class="eyebrow">Privacy</p>
+	  <h2 id="privacy-title">No Viewo account.<br />No analytics.</h2>
+	</div>
+	<div>
+	  <p>Viewo stores playlists and guide data on your device and connects to the sources you configure. If you enable playlist sync with Viewo Pro, it runs through your own iCloud account.</p>
+	  <a class="text-link" href="privacy/">Read the privacy policy <span aria-hidden="true">↗</span></a>
+	</div>
       </div>
     </section>
 
-    <!-- Download -->
-    <section class="download" id="download">
-      <div class="download__bg" aria-hidden="true"></div>
-      <div class="wrap download__inner" data-reveal>
-        <img class="download__icon" src="assets/img/app-icon.png" alt="Viewo app icon" width="80" height="80" />
-        <h2 class="section-title">Coming January 2027.</h2>
-        <p class="section-lede">Viewo is currently in closed beta. The planned universal release will support iPhone, iPad, Mac, and Apple TV.</p>
-
-        <div class="store-badge" aria-disabled="true">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M17.05 12.54c-.03-2.96 2.42-4.38 2.53-4.45-1.38-2.02-3.52-2.3-4.29-2.33-1.82-.18-3.55 1.08-4.48 1.08-.92 0-2.34-1.05-3.85-1.02-1.98.03-3.81 1.15-4.83 2.93-2.06 3.58-.53 8.88 1.48 11.79.98 1.42 2.15 3.02 3.69 2.96 1.48-.06 2.04-.96 3.83-.96 1.79 0 2.3.96 3.86.93 1.6-.03 2.61-1.45 3.58-2.88 1.13-1.65 1.59-3.25 1.62-3.33-.04-.02-3.11-1.19-3.14-4.72zM14.25 4.15c.82-.99 1.37-2.37 1.22-3.75-1.18.05-2.61.79-3.46 1.78-.76.88-1.43 2.29-1.25 3.64 1.32.1 2.66-.67 3.49-1.67z"/>
-          </svg>
-          <span class="store-badge__text">
-            <small>Planned launch · January 2027</small>
-            <strong>Coming to App Store</strong>
-          </span>
-        </div>
-        <span class="download__note">Closed beta · iOS · iPadOS · macOS · tvOS</span>
-      </div>
+    <section class="wrap launch" id="download" aria-label="App Store launch">
+      <details class="launch__details">
+	<summary class="launch__button">
+	  <svg class="launch__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+	    <rect width="32" height="32" rx="8" fill="#087bd9" />
+	    <path d="M8 20h12m3 0h1M10 24l1-2m2-3 6-10m-5 0 1.5 2.5m2 3.5 5.5 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
+	  </svg>
+	  <span class="launch__label"><span>Coming to the</span><strong>App Store</strong></span>
+	  <span class="launch__chevron" aria-hidden="true">⌄</span>
+	</summary>
+	<p>Closed beta. App Store release planned for early 2027 on iPhone, iPad, and Apple TV.</p>
+      </details>
+      <p class="launch__timing">Planned for early 2027</p>
     </section>
   </main>
 
