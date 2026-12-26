@@ -10,6 +10,10 @@
   <link rel="apple-touch-icon" href="../assets/img/app-icon.png" />
   <link rel="stylesheet" href="../assets/css/style.css" />
   <link rel="stylesheet" href="../assets/css/legal.css" />
+
+<link rel="stylesheet" href="contact.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="contact.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -183,7 +187,25 @@
     <section id="contact" aria-labelledby="contact-heading">
       <h2 id="contact-heading">Contact support</h2>
       <p>Tell us your device model, system version, Viewo version, and what happened. Leave out passwords, private playlist URLs, and payment details.</p>
-      <a class="text-link" href="mailto:viewo.support@emedeiros.me">viewo.support@emedeiros.me</a>
+      <form class="contact-form" data-app="viewo" method="post">
+  <div class="contact-row">
+    <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" maxlength="100" required></label>
+    <label><span data-i18n="formEmail">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+  </div>
+  <div class="contact-row">
+    <label><span data-i18n="formCategory">Category</span><select name="category"><option value="general" data-i18n="formGeneral">General inquiry</option><option value="bug" data-i18n="formBug">Bug report</option><option value="feature" data-i18n="formFeature">Feature request</option><option value="billing" data-i18n="formBilling">Subscription & billing</option><option value="privacy" data-i18n="formPrivacy">Privacy request</option></select></label>
+    <label><span data-i18n="formPlatform">Platform</span><select name="platform"><option value="iOS" selected>iOS</option><option value="iPadOS">iPadOS</option><option value="macOS">macOS</option><option value="tvOS">tvOS</option><option value="other" data-i18n="formOther">Other</option></select></label>
+  </div>
+  <label><span data-i18n="formMessage">Message</span><textarea name="message" rows="6" maxlength="4000" required aria-describedby="contact-hint"></textarea></label>
+  <p id="contact-hint" class="contact-note" data-i18n="formHint">Do not include passwords, payment information or private medical information.</p>
+  <div hidden><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <p class="contact-note"><span data-i18n="formNotice">Cloudflare verifies submissions and delivers your message to our support inbox.</span> <a href="../privacy/" data-i18n="formPrivacyLink">Privacy policy</a>.</p>
+  <div class="cf-turnstile" data-sitekey="0x4AAAAAAHCaWxlx-AIiuPoS" data-action="contact" data-size="flexible"></div>
+  <button class="contact-submit" type="submit" data-i18n="formSend" disabled>Send message</button>
+  <p class="contact-status" role="status" aria-live="polite"></p>
+  <noscript><p class="contact-note" data-i18n="formNoScript">JavaScript is required for this form. You can also contact us by email.</p></noscript>
+</form>
+<a class="text-link" href="mailto:viewo.support@emedeiros.me">viewo.support@emedeiros.me</a>
       <p>We usually reply in English within a few business days.</p>
     </section>
 
