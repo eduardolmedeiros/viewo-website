@@ -187,7 +187,7 @@
     <section id="contact" aria-labelledby="contact-heading">
       <h2 id="contact-heading">Contact support</h2>
       <p>Tell us your device model, system version, Viewo version, and what happened. Leave out passwords, private playlist URLs, and payment details.</p>
-      <form class="contact-form" data-app="viewo" method="post">
+      <form id="contact-form" class="contact-form" data-app="viewo" method="post">
   <div class="contact-row">
     <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" maxlength="100" required></label>
     <label><span data-i18n="formEmail">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
@@ -203,9 +203,8 @@
   <div class="cf-turnstile" data-sitekey="0x4AAAAAAHCaWxlx-AIiuPoS" data-action="contact" data-size="flexible"></div>
   <button class="contact-submit" type="submit" data-i18n="formSend" disabled>Send message</button>
   <p class="contact-status" role="status" aria-live="polite"></p>
-  <noscript><p class="contact-note" data-i18n="formNoScript">JavaScript is required for this form. You can also contact us by email.</p></noscript>
+  <noscript><p class="contact-note" data-i18n="formNoScript">JavaScript is required for this form.</p></noscript>
 </form>
-<a class="text-link" href="mailto:viewo.support@emedeiros.me">viewo.support@emedeiros.me</a>
       <p>We usually reply in English within a few business days.</p>
     </section>
 
@@ -238,7 +237,7 @@
         <a href="../privacy/">Privacy</a> ·
         <a href="../support/">Support</a> ·
         <a href="../licenses/">Licenses</a> ·
-        <a href="mailto:viewo.support@emedeiros.me">Contact</a>
+        <a href="#contact-form">Contact</a>
       </p>
     </div>
   </footer>

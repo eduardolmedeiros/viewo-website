@@ -30,7 +30,7 @@
       form.reset();
       show('formSent','Message sent. Thank you!');
     } catch {
-      show('formFailed','Could not send your message. Please try again or email us directly.');
+      show('formFailed','Could not send your message. Please try again later.');
     } finally {
       button.disabled = false;
       form.removeAttribute('aria-busy');
