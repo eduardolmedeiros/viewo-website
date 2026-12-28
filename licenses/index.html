@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Licenses — Viewo</title>
-  <meta name="description" content="Third-party software notices and the LGPL-2.1 license text for Viewo." />
+  <meta name="description" content="Third-party software notices for Viewo, including VLCKit and the Google Cast SDK, and the LGPL-2.1 license text." />
   <meta name="theme-color" content="#10121b" />
   <link rel="icon" type="image/png" href="../assets/img/app-icon.png" />
   <link rel="apple-touch-icon" href="../assets/img/app-icon.png" />
@@ -34,7 +34,7 @@
     <p class="eyebrow">Legal</p>
     <h1>Licenses</h1>
     <p class="legal__meta">
-      Third-party software notices for Viewo · Last updated 18 November 2026
+      Third-party software notices for Viewo · Last updated 28 December 2026
     </p>
 
     <p>
@@ -42,40 +42,44 @@
       All rights reserved. Third-party components remain under their own licenses.
     </p>
 
-    <div class="legal__card">
-      <p>
-        <strong>MobileVLCKit 3.7.3</strong><br />
-        Licensed under the GNU Lesser General Public License, version 2.1 or later
-        (LGPL-2.1-or-later). MobileVLCKit is included as an unmodified dynamic
-        framework and is dynamically linked with Viewo.
-      </p>
-    </div>
-
-    <h2>MobileVLCKit / VLCKit</h2>
+    <h2>VLCKit 4.0.0-a28</h2>
     <p>
-      MobileVLCKit is built from VLCKit and VLC. The complete corresponding source
-      for the LGPL-covered library is available upstream. Viewo does not modify
-      MobileVLCKit.
+      Used on iPhone, iPad, and Apple TV. Licensed under the GNU Lesser General Public
+      License, version 2.1 or later (LGPL-2.1-or-later). Viewo uses the binary published
+      by VideoLAN and links to it dynamically. The library code is not modified; the build
+      adds an Apple privacy manifest to the framework bundle.
     </p>
     <ul>
       <li>
         <strong>Source code:</strong>
-        <a href="https://code.videolan.org/videolan/VLCKit" rel="noopener">VLCKit</a>
+        <a href="https://code.videolan.org/videolan/VLCKit/-/tree/4.0.0-a28" rel="noopener">VLCKit 4.0.0-a28</a>
         and
-        <a href="https://github.com/videolan/vlc" rel="noopener">VLC</a>
-      </li>
-      <li>
-        <strong>Packaging:</strong>
-        <a href="https://github.com/showbie/MobileVLCKit-SPM" rel="noopener">MobileVLCKit-SPM</a>
-      </li>
-      <li>
-        <strong>Verbatim notices:</strong>
-        <a href="third-party-notices.txt">ThirdPartyNotices.txt</a>
+        <a href="https://code.videolan.org/videolan/vlc/-/commit/cecd7211e" rel="noopener">VLC at cecd7211e</a>,
+        the revision its build script specifies
       </li>
     </ul>
     <p>
-      MobileVLCKit and VLC are provided without warranty. The complete LGPL-2.1
-      license text follows.
+      VLCKit and VLC are provided without warranty. The complete LGPL-2.1 license text
+      is at the end of this page.
+    </p>
+
+    <h2>Google Cast iOS SDK 4.8.6</h2>
+    <p>
+      Used on iPhone and iPad only. Provided by Google under the
+      <a href="https://developers.google.com/cast/docs/terms" rel="noopener">Google Cast SDK terms</a>.
+      It includes open source components under their own licenses.
+    </p>
+
+    <h2>GTMSessionFetcher 3.5.0</h2>
+    <p>
+      Used on iPhone and iPad only. Licensed under the Apache License 2.0.
+      <a href="https://github.com/google/gtm-session-fetcher/tree/v3.5.0" rel="noopener">Source code</a>
+    </p>
+
+    <h2>Complete notices</h2>
+    <p>
+      The complete notices, including those for the components in the Google Cast SDK,
+      are in <a href="third-party-notices.txt">ThirdPartyNotices.txt</a>.
     </p>
 
     <div class="license-text">
