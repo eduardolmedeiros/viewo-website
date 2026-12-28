@@ -4,12 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Viewo</title>
-  <meta name="description" content="Viewo privacy policy: no accounts, no analytics, and no tracking." />
+  <meta name="description" content="Viewo privacy policy: no Viewo account, no advertising, and how the app handles your data." />
   <meta name="theme-color" content="#10121b" />
   <link rel="icon" type="image/png" href="../assets/img/app-icon.png" />
   <link rel="apple-touch-icon" href="../assets/img/app-icon.png" />
   <link rel="stylesheet" href="../assets/css/style.css" />
   <link rel="stylesheet" href="../assets/css/legal.css" />
+  <link rel="alternate" hreflang="en" href="https://viewo.emedeiros.me/privacy/" />
+  <link rel="alternate" hreflang="es" href="https://viewo.emedeiros.me/privacy/es/" />
+  <link rel="alternate" hreflang="nl" href="https://viewo.emedeiros.me/privacy/nl/" />
+  <link rel="alternate" hreflang="de" href="https://viewo.emedeiros.me/privacy/de/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://viewo.emedeiros.me/privacy/pt-br/" />
+  <link rel="alternate" hreflang="fr" href="https://viewo.emedeiros.me/privacy/fr/" />
+  <link rel="alternate" hreflang="x-default" href="https://viewo.emedeiros.me/privacy/" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,8 +41,9 @@
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
     <p class="legal__meta">
-      Effective 18 November 2026 · Controller: Eduardo Luis de Medeiros · Netherlands
+      Effective 28 December 2026 · Controller: Eduardo Luis de Medeiros · Netherlands
     </p>
+    <nav class="legal__meta" aria-label="Language"><span aria-current="page">English</span> · <a href="es/" lang="es" hreflang="es">Español</a> · <a href="nl/" lang="nl" hreflang="nl">Nederlands</a> · <a href="de/" lang="de" hreflang="de">Deutsch</a> · <a href="pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> · <a href="fr/" lang="fr" hreflang="fr">Français</a></nav>
 
     <p>
       Viewo is a media player for M3U playlists. It does not provide channels,
@@ -45,9 +53,11 @@
 
     <div class="legal__card">
       <p>
-        <strong>Short version:</strong> Viewo has no accounts, no advertising, no
-        analytics, and no third-party trackers. Your playlist and playback data stays
-        on your device unless you enable iCloud sync or connect to a source you choose.
+        <strong>Short version:</strong> Viewo has no accounts, no advertising, and
+        no analytics operated by the developer. Your playlist and playback data
+        stays on your device unless you enable iCloud sync, connect to a source you
+        choose, or cast to a Chromecast device. Google's casting component on iPhone
+        and iPad may collect diagnostic data.
       </p>
     </div>
 
@@ -92,10 +102,53 @@
     <h2>iCloud sync</h2>
     <p>
       iCloud sync is optional. When enabled, details of remote playlists, including
-      their full playlist and guide URLs and deletion records, are stored in your
-      private iCloud key-value store. Imported playlist files and their library entries
-      stay on the importing device. The developer does not
-      receive or have access to your iCloud data.
+      their full playlist and guide URLs, any custom HTTP headers, and deletion
+      records, are stored in your private iCloud key-value store. If those URLs or
+      headers contain a username or password, that information is synced too. The
+      username and password you enter for Xtream Codes are not synced. Imported
+      playlist files and their library entries stay on the importing device. The
+      developer does not receive or have access to your iCloud data.
+    </p>
+
+    <h2>Xtream Codes credentials</h2>
+    <p>
+      If you sign in with Xtream Codes, Viewo stores your username and password in
+      the Keychain on that device. They are not synced through iCloud and are not
+      sent to the developer. Viewo sends them to your provider to sign in and load
+      your content, over an unencrypted connection if your provider uses HTTP. They
+      are kept, with no time limit, until you delete the playlist on that device or
+      change it to an M3U playlist. Xtream Codes channel URLs also contain your
+      username and password. Viewo encrypts these URLs when it saves them on your
+      device for favorites, recents, hidden channels, and playback progress.
+    </p>
+
+    <h2>Purchases</h2>
+    <p>
+      Viewo Pro is an optional one-time purchase made through Apple's App Store.
+      Apple processes the payment and handles your payment details under its own
+      <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store
+      privacy terms</a>. The developer does not receive your card or billing
+      details. Viewo checks the purchase information provided by Apple on your
+      device and uses it only to unlock and restore Pro features. It does not send
+      this information to a server operated by the developer.
+    </p>
+
+    <h2>Chromecast</h2>
+    <p>
+      Casting is available on iPhone and iPad and is optional. If you choose to
+      cast, Viewo looks for Chromecast devices on your local network and sends the
+      selected device the stream URL, the channel or title name, the content type,
+      and the starting position. The stream URL may contain your provider username
+      and password, as Xtream Codes URLs do. The Chromecast device then connects
+      directly to your source, which can receive its IP address and request headers.
+    </p>
+    <p>
+      The iPhone and iPad app includes the Google Cast SDK. It starts when you use
+      casting, or when you reopen the app after it closed during a casting session. By default, this SDK collects
+      diagnostic data to improve the reliability of Cast device discovery. Google
+      handles this data under the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The
+      developer does not receive information about what you cast.
     </p>
 
     <h2>Home Screen widgets</h2>
@@ -132,8 +185,11 @@
     <h2>Retention and deletion</h2>
     <p>
       Local app data remains until you delete a playlist, clear the app's data, or
-      uninstall Viewo. To remove synced metadata, turn off iCloud sync and delete the
-      app's iCloud data through your Apple ID settings. You can also contact us for help.
+      uninstall Viewo. Some records, such as hidden channels and playback progress,
+      may remain after you delete a playlist. Keychain items may remain after you
+      uninstall the app, so delete your Xtream Codes playlists first. To remove
+      synced metadata, turn off iCloud sync and delete the app's iCloud data through
+      your Apple ID settings. You can also contact us for help.
     </p>
 
     <h2>Your rights</h2>
@@ -160,9 +216,10 @@
 
     <h2>Security</h2>
     <p>
-      Data is stored in the app's sandbox and, when enabled, in your private iCloud store.
-      No method of storage or transmission is completely secure, so protect your device and
-      only use sources you trust.
+      Data is stored in the app's sandbox, in the device Keychain for Xtream Codes
+      credentials and, when enabled, in your private iCloud store. No method of
+      storage or transmission is completely secure, so protect your device and only
+      use sources you trust.
     </p>
 
     <h2>Changes</h2>
