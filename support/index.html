@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="../assets/css/style.css" />
   <link rel="stylesheet" href="../assets/css/legal.css" />
 
-<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="contact.css?v=2">
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script src="contact.js" defer></script>
+<script src="contact.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -198,6 +198,17 @@
   </div>
   <label><span data-i18n="formMessage">Message</span><textarea name="message" rows="6" maxlength="4000" required aria-describedby="contact-hint"></textarea></label>
   <p id="contact-hint" class="contact-note" data-i18n="formHint">Do not include passwords, payment information or private medical information.</p>
+  <div class="contact-photo" role="group" aria-labelledby="photo-label">
+    <span id="photo-label" class="contact-photo-label" data-i18n="formPhoto">Photo or screenshot (optional)</span>
+    <input type="file" accept="image/*" hidden>
+    <img class="contact-photo-preview" alt="" hidden>
+    <div class="contact-photo-actions">
+      <button type="button" class="contact-photo-pick" aria-describedby="photo-hint photo-error" disabled><span data-i18n="formPhotoAdd">Attach image</span><span data-i18n="formPhotoChange" hidden>Change image</span></button>
+      <button type="button" class="contact-photo-remove" data-i18n="formPhotoRemove" hidden>Remove image</button>
+    </div>
+    <p id="photo-hint" class="contact-note" data-i18n="formPhotoHint">Show us where the problem is. Check that the image has no private information.</p>
+    <p id="photo-error" class="contact-photo-error" role="alert"></p>
+  </div>
   <div hidden><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
   <p class="contact-note"><span data-i18n="formNotice">Cloudflare verifies submissions and delivers your message to our support inbox.</span> <a href="../privacy/" data-i18n="formPrivacyLink">Privacy policy</a>.</p>
   <div class="cf-turnstile" data-sitekey="0x4AAAAAAHCaWxlx-AIiuPoS" data-action="contact" data-size="flexible"></div>
