@@ -1,88 +1,105 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Licenses — Viewo</title>
   <meta name="description" content="Third-party software notices for Viewo, including VLCKit and the Google Cast SDK, and the LGPL-2.1 license text." />
-  <meta name="theme-color" content="#10121b" />
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0d0f17" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light dark" />
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
   <link rel="icon" type="image/png" href="../assets/img/app-icon.png" />
   <link rel="apple-touch-icon" href="../assets/img/app-icon.png" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
-  <link rel="stylesheet" href="../assets/css/legal.css" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261230a" />
+  <link rel="stylesheet" href="../assets/css/legal.css?v=20261229" />
+  <script src="../assets/js/locales.js?v=20261230a" defer></script>
+  <script src="../assets/js/main.js?v=20261230a" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page="licenses">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="nav">
     <div class="nav__inner">
-      <a class="brand" href="../" aria-label="Viewo home">
-        <img class="brand__logo" src="../assets/img/logo-dark-background.svg" alt="" width="585" height="153" />
+      <a class="brand" href="../" aria-label="Viewo home" data-i18n-aria="homeLabel">
+        <img class="brand__logo logo-on-dark" src="../assets/img/logo-dark-background.svg" alt="" width="585" height="153" />
+        <img class="brand__logo logo-on-light" src="../assets/img/logo-light-background.svg" alt="" width="585" height="153" />
       </a>
-
-      <nav class="nav__links" aria-label="Primary">
-	<a href="../#top">Home</a>
-	<a href="../support/">Support</a>
-	<a href="../privacy/">Privacy</a>
-	<a href="../licenses/" aria-current="page">Licenses</a>
+      <nav class="nav__links" aria-label="Primary" data-i18n-aria="navLabel">
+        <a href="../#top" data-i18n="navHome">Home</a>
+        <a href="../support/" data-i18n="navSupport">Support</a>
+        <a href="../privacy/" data-i18n="navPrivacy">Privacy</a>
+        <a href="../licenses/" aria-current="page" data-i18n="navLicenses">Licenses</a>
       </nav>
-      <a class="nav__cta" href="../#download">Launch info <span aria-hidden="true">↓</span></a>
+      <div class="nav__tools">
+        <label class="language">
+          <svg class="language__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="M3 12h18 M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9 M12 3C9.5 5.6 8.3 8.6 8.3 12s1.2 6.4 3.7 9" /></svg>
+          <select id="language-picker" aria-label="Choose language" data-i18n-aria="languageLabel" disabled>
+            <option value="en" lang="en">English</option>
+            <option value="pt-BR" lang="pt-BR">Português (Brasil)</option>
+            <option value="es" lang="es">Español</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="nl" lang="nl">Nederlands</option>
+          </select>
+        </label>
+        <button class="theme" type="button" aria-label="Switch to light mode"><svg class="theme__sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg><svg class="theme__moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" /></svg></button>
+      </div>
     </div>
   </header>
 
   <main id="main" class="legal wrap">
-    <p class="eyebrow">Legal</p>
-    <h1>Licenses</h1>
-    <p class="legal__meta">
-      Third-party software notices for Viewo · Last updated 28 December 2026
+    <p class="eyebrow" data-i18n="legalEye">Legal</p>
+    <h1 data-i18n="navLicenses">Licenses</h1>
+    <p class="legal__meta" data-i18n="licMeta">Third-party software notices for Viewo · Last updated 28 December 2026
     </p>
 
-    <p>
-      Viewo is proprietary software. Copyright © 2026 Eduardo Luis de Medeiros.
+    <p data-i18n="licIntro">Viewo is proprietary software. Copyright © 2026 Eduardo Luis de Medeiros.
       All rights reserved. Third-party components remain under their own licenses.
     </p>
 
     <h2>VLCKit 4.0.0-a28</h2>
-    <p>
-      Used on iPhone, iPad, and Apple TV. Licensed under the GNU Lesser General Public
+    <p data-i18n="licVlc">
+      Used on iPhone, iPad, Mac, and Apple TV. Licensed under the GNU Lesser General Public
       License, version 2.1 or later (LGPL-2.1-or-later). Viewo uses the binary published
       by VideoLAN and links to it dynamically. The library code is not modified; the build
       adds an Apple privacy manifest to the framework bundle.
     </p>
     <ul>
       <li>
-        <strong>Source code:</strong>
+        <strong data-i18n="licSource">Source code:</strong>
         <a href="https://code.videolan.org/videolan/VLCKit/-/tree/4.0.0-a28" rel="noopener">VLCKit 4.0.0-a28</a>
-        and
+        <span data-i18n="licAnd">and</span>
         <a href="https://code.videolan.org/videolan/vlc/-/commit/cecd7211e" rel="noopener">VLC at cecd7211e</a>,
-        the revision its build script specifies
+        <span data-i18n="licRevision">the revision its build script specifies</span>
       </li>
     </ul>
-    <p>
-      VLCKit and VLC are provided without warranty. The complete LGPL-2.1 license text
+    <p data-i18n="licWarranty">VLCKit and VLC are provided without warranty. The complete LGPL-2.1 license text
       is at the end of this page.
     </p>
 
     <h2>Google Cast iOS SDK 4.8.6</h2>
-    <p>
+    <p data-i18n="licCast">
       Used on iPhone and iPad only. Provided by Google under the
       <a href="https://developers.google.com/cast/docs/terms" rel="noopener">Google Cast SDK terms</a>.
       It includes open source components under their own licenses.
     </p>
 
     <h2>GTMSessionFetcher 3.5.0</h2>
-    <p>
+    <p data-i18n="licGtm">
       Used on iPhone and iPad only. Licensed under the Apache License 2.0.
       <a href="https://github.com/google/gtm-session-fetcher/tree/v3.5.0" rel="noopener">Source code</a>
     </p>
 
-    <h2>Complete notices</h2>
-    <p>
+    <h2 data-i18n="licNoticesTitle">Complete notices</h2>
+    <p data-i18n="licNotices">
       The complete notices, including those for the components in the Google Cast SDK,
       are in <a href="third-party-notices.txt">ThirdPartyNotices.txt</a>.
     </p>
 
-    <div class="license-text">
+    <p class="legal__meta" data-i18n="licEnglish">The license text below is the official English version.</p>
+
+    <div class="license-text" lang="en">
       <h2 class="license-title">GNU LESSER GENERAL PUBLIC LICENSE</h2>
       <p class="license-version">Version 2.1, February 1999</p>
       <p class="license-meta">Copyright (C) 1991, 1999 Free Software Foundation, Inc.<br><a href="https://fsf.org/">https://fsf.org/</a><br>Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.</p>
@@ -186,8 +203,8 @@ License along with this library; if not, see &lt;https://www.gnu.org/licenses/&g
 <p>That's all there is to it!</p>
     </div>
 
-    <h2>Apple Frameworks</h2>
-    <p>
+    <h2 data-i18n="licAppleTitle">Apple Frameworks</h2>
+    <p data-i18n="licApple">
       Viewo uses Apple system frameworks, including SwiftUI, AVFoundation, AVKit,
       MediaPlayer, UIKit, and iCloud. These frameworks are provided by Apple under
       the terms that accompany the iOS SDK.
@@ -197,19 +214,16 @@ License along with this library; if not, see &lt;https://www.gnu.org/licenses/&g
   <footer class="footer">
     <div class="wrap footer__inner">
       <div class="footer__brand">
-        <img class="brand__logo" src="../assets/img/logo-dark-background.svg" alt="Viewo" width="585" height="153" />
+        <img class="brand__logo logo-on-dark" src="../assets/img/logo-dark-background.svg" alt="Viewo" width="585" height="153" />
+        <img class="brand__logo logo-on-light" src="../assets/img/logo-light-background.svg" alt="Viewo" width="585" height="153" />
       </div>
-      <p class="footer__disclaimer">
-        Viewo is a client application only. It ships with no content, subscriptions, or
-        playlists. You are responsible for ensuring that any source you add is legal in your
-        jurisdiction and that you have permission to access it.
-      </p>
+      <p class="footer__disclaimer" data-i18n="footerDisclaimer">Viewo is a client application only. It ships with no content, subscriptions, or playlists. You are responsible for ensuring that any source you add is legal in your jurisdiction and that you have permission to access it.</p>
       <p class="footer__meta">
-        © 2026 Eduardo Luis de Medeiros. All rights reserved.
-        <a href="../privacy/">Privacy</a> ·
-        <a href="../support/">Support</a> ·
-        <a href="./">Licenses</a> ·
-        <a href="../support/#contact-form">Contact</a>
+        © <span id="year">2026</span> Eduardo Luis de Medeiros. <span data-i18n="footerRights">All rights reserved.</span>
+        <a href="../privacy/" data-i18n="navPrivacy">Privacy</a> ·
+        <a href="../support/" data-i18n="navSupport">Support</a> ·
+        <a href="../licenses/" data-i18n="navLicenses">Licenses</a> ·
+        <a href="../support/#contact-form" data-i18n="footerContact">Contact</a>
       </p>
     </div>
   </footer>

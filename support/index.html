@@ -1,192 +1,204 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Support — Viewo</title>
-  <meta name="description" content="Get help with Viewo on iPhone, iPad, and Apple TV, and compare the planned Free and Pro features." />
-  <meta name="theme-color" content="#10121b" />
+  <meta name="description" content="Get help with Viewo on iPhone, iPad, Mac, and Apple TV, and compare the planned Free and Pro features." />
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0d0f17" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light dark" />
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
   <link rel="icon" type="image/png" href="../assets/img/app-icon.png" />
   <link rel="apple-touch-icon" href="../assets/img/app-icon.png" />
-  <link rel="stylesheet" href="../assets/css/style.css" />
-  <link rel="stylesheet" href="../assets/css/legal.css" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261230a" />
+  <link rel="stylesheet" href="../assets/css/legal.css?v=20261229" />
 
 <link rel="stylesheet" href="contact.css?v=2">
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script src="contact.js?v=2" defer></script>
+<script src="../assets/js/locales.js?v=20261230a" defer></script>
+  <script src="../assets/js/main.js?v=20261230a" defer></script>
+<script src="contact.js?v=3" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page="support">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
   <header class="nav">
     <div class="nav__inner">
-      <a class="brand" href="../" aria-label="Viewo home">
-        <img class="brand__logo" src="../assets/img/logo-dark-background.svg" alt="" width="585" height="153" />
+      <a class="brand" href="../" aria-label="Viewo home" data-i18n-aria="homeLabel">
+        <img class="brand__logo logo-on-dark" src="../assets/img/logo-dark-background.svg" alt="" width="585" height="153" />
+        <img class="brand__logo logo-on-light" src="../assets/img/logo-light-background.svg" alt="" width="585" height="153" />
       </a>
-
-      <nav class="nav__links" aria-label="Primary">
-	<a href="../#top">Home</a>
-	<a href="../support/" aria-current="page">Support</a>
-	<a href="../privacy/">Privacy</a>
-	<a href="../licenses/">Licenses</a>
+      <nav class="nav__links" aria-label="Primary" data-i18n-aria="navLabel">
+        <a href="../#top" data-i18n="navHome">Home</a>
+        <a href="../support/" aria-current="page" data-i18n="navSupport">Support</a>
+        <a href="../privacy/" data-i18n="navPrivacy">Privacy</a>
+        <a href="../licenses/" data-i18n="navLicenses">Licenses</a>
       </nav>
-      <a class="nav__cta" href="../#download">Launch info <span aria-hidden="true">↓</span></a>
+      <div class="nav__tools">
+        <label class="language">
+          <svg class="language__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="M3 12h18 M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9 M12 3C9.5 5.6 8.3 8.6 8.3 12s1.2 6.4 3.7 9" /></svg>
+          <select id="language-picker" aria-label="Choose language" data-i18n-aria="languageLabel" disabled>
+            <option value="en" lang="en">English</option>
+            <option value="pt-BR" lang="pt-BR">Português (Brasil)</option>
+            <option value="es" lang="es">Español</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="nl" lang="nl">Nederlands</option>
+          </select>
+        </label>
+        <button class="theme" type="button" aria-label="Switch to light mode"><svg class="theme__sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg><svg class="theme__moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" /></svg></button>
+      </div>
     </div>
   </header>
 
   <main id="main" class="legal wrap support">
     <header class="support-intro">
-      <h1>Viewo Support</h1>
-      <p>Help for iPhone, iPad, and Apple TV</p>
-      <nav aria-label="Support topics">
-	<a href="#free-vs-pro">Compare plans</a>
-	<a href="#questions">Common questions</a>
-	<a href="#contact">Contact support</a>
+      <h1 data-i18n="supTitle">Viewo Support</h1>
+      <p data-i18n="supLead">Help for iPhone, iPad, Mac, and Apple TV</p>
+      <nav aria-label="Support topics" data-i18n-aria="supTopics">
+	<a href="#free-vs-pro" data-i18n="supTopicPlans">Compare plans</a>
+	<a href="#questions" data-i18n="supTopicFaq">Common questions</a>
+	<a href="#contact" data-i18n="supTopicContact">Contact support</a>
       </nav>
     </header>
 
     <section id="free-vs-pro" aria-labelledby="plans-heading">
-      <h2 id="plans-heading">Free vs. Viewo Pro</h2>
-      <p>At launch, you’ll be able to play one playlist per device for free. A one-time purchase unlocks Pro.</p>
+      <h2 id="plans-heading" data-i18n="supPlans">Free vs. Viewo Pro</h2>
+      <p data-i18n="supPlansIntro">At launch, you’ll be able to play one playlist per device for free. A one-time purchase unlocks Pro.</p>
       <div class="comparison">
 	<table aria-labelledby="plans-heading">
 	  <colgroup><col class="feature-column" /><col /><col class="pro-column" /></colgroup>
 	  <thead>
 	    <tr>
-	      <th scope="col">Feature</th>
-	      <th scope="col">Free</th>
+	      <th scope="col" data-i18n="colFeature">Feature</th>
+	      <th scope="col" data-i18n="planFree">Free</th>
 	      <th scope="col">Viewo <span class="pro-label">Pro</span></th>
 	    </tr>
 	  </thead>
 	  <tbody>
 	    <tr class="category">
 	      <th colspan="3" scope="rowgroup">
-		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5H3z M3 15h18 M3 20h12" /></svg>
-		Playlists &amp; organization
-	      </th>
+		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5H3z M3 15h18 M3 20h12" /></svg> <span data-i18n="catPlaylists">Playlists &amp; organization</span></th>
 	    </tr>
 	    <tr>
-	      <th scope="row">Playlists</th>
-	      <td>1 per device</td>
-	      <td>Unlimited</td>
+	      <th scope="row" data-i18n="rowPlaylists">Playlists</th>
+	      <td data-i18n="onePerDevice">1 per device</td>
+	      <td data-i18n="unlimited">Unlimited</td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Hide channels</th>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowHideChannels">Hide channels</th>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Hide categories</th>
-	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowHideCategories">Hide categories</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable" data-i18n-aria="unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Sync playlists via iCloud</th>
-	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowSync">Sync playlists via iCloud</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable" data-i18n-aria="unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	  </tbody>
 	  <tbody>
 	    <tr class="category">
 	      <th colspan="3" scope="rowgroup">
-		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M10 8l6 4-6 4z" /></svg>
-		Playback &amp; live TV
-	      </th>
+		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M10 8l6 4-6 4z" /></svg> <span data-i18n="catPlayback">Playback &amp; live TV</span></th>
 	    </tr>
 	    <tr>
-	      <th scope="row">Full playback</th>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowPlayback">Full playback</th>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Resume playback</th>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowResume">Resume playback</th>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Autoplay next episode</th>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowAutoplay">Autoplay next episode</th>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Current program info</th>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowNow">Current program info</th>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Full XMLTV guide</th>
-	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowGuide">Full XMLTV guide</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable" data-i18n-aria="unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Multi-View</th>
-	      <td><span class="availability no" role="img" aria-label="Unavailable"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowMulti">Multi-View</th>
+	      <td><span class="availability no" role="img" aria-label="Unavailable" data-i18n-aria="unavailable"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	  </tbody>
 	  <tbody>
 	    <tr class="category">
 	      <th colspan="3" scope="rowgroup">
-		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5m5 0h8M3 17h10m5 0h3 M8 4v6m10 4v6" /></svg>
-		Personalization
-	      </th>
+		<svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h5m5 0h8M3 17h10m5 0h3 M8 4v6m10 4v6" /></svg> <span data-i18n="catPersonal">Personalization</span></th>
 	    </tr>
 	    <tr>
-	      <th scope="row">Search, favorites &amp; recents</th>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowSearch">Search, favorites &amp; recents</th>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Widgets on iPhone and iPad</th>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
-	      <td><span class="availability yes" role="img" aria-label="Included"></span></td>
+	      <th scope="row" data-i18n="rowWidgets">Widgets on iPhone and iPad</th>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
+	      <td><span class="availability yes" role="img" aria-label="Included" data-i18n-aria="included"></span></td>
 	    </tr>
 	    <tr>
-	      <th scope="row">Themes</th>
+	      <th scope="row" data-i18n="rowThemes">Themes</th>
 	      <td>Viewo</td>
-	      <td>All themes</td>
+	      <td data-i18n="allThemes">All themes</td>
 	    </tr>
 	  </tbody>
 	</table>
       </div>
-      <p class="comparison-note">Bring your own M3U playlist or Xtream Codes account. Both plans require your own content.</p>
+      <p class="comparison-note" data-i18n="compNote">Bring your own M3U playlist or Xtream Codes account. Both plans require your own content.</p>
     </section>
 
     <section id="questions" aria-labelledby="faq-heading">
-      <h2 id="faq-heading">Common questions</h2>
+      <h2 id="faq-heading" data-i18n="supTopicFaq">Common questions</h2>
       <details>
-	<summary>How do I add a playlist?</summary>
-	<p>Open your playlists and choose the add option. Paste an M3U or M3U8 URL, or choose Xtream Codes and enter your provider details. On iPhone and iPad, you can also import from Files or use the share sheet. On Apple TV, you can import a playlist by scanning the QR code shown in Viewo.</p>
+	<summary data-i18n="q1">How do I add a playlist?</summary>
+	<p data-i18n="a1">Open your playlists and choose the add option. Paste an M3U or M3U8 URL, or choose Xtream Codes and enter your provider details. On iPhone and iPad, you can also import from Files or use the share sheet. On Apple TV, you can import a playlist by scanning the QR code shown in Viewo.</p>
       </details>
       <details>
-	<summary>Why does a channel not play?</summary>
-	<p>The source may be offline, geo-restricted, using an unsupported format, or requiring a different URL. Try the stream in another player. Viewo uses AVPlayer for HLS/MP4 and VLCKit for formats such as RTSP and MPEG-TS. Some providers block playback outside their own apps.</p>
+	<summary data-i18n="q2">Why does a channel not play?</summary>
+	<p data-i18n="a2">The source may be offline, geo-restricted, using an unsupported format, or requiring a different URL. Try the stream in another player. Viewo uses AVPlayer for HLS/MP4 and VLCKit for formats such as RTSP and MPEG-TS. Some providers block playback outside their own apps.</p>
       </details>
       <details>
-	<summary>Why is the guide empty?</summary>
-	<p>The playlist may not include an XMLTV guide URL. Add one in the playlist editor, or set a default guide URL in Settings → Program Guide. Guide data must match the channel IDs or names in your playlist. The full guide screen is planned for Viewo Pro.</p>
+	<summary data-i18n="q3">Why is the guide empty?</summary>
+	<p data-i18n="a3">The playlist may not include an XMLTV guide URL. Add one in the playlist editor, or set a default guide URL in Settings → Program Guide. Guide data must match the channel IDs or names in your playlist. The full guide screen is planned for Viewo Pro.</p>
       </details>
       <details>
-	<summary>Does Viewo include channels?</summary>
-	<p>No. Viewo ships with no content. You must provide a source you are legally allowed to access. Viewo cannot help you find or obtain playlists.</p>
+	<summary data-i18n="q4">Does Viewo include channels?</summary>
+	<p data-i18n="a4">No. Viewo ships with no content. You must provide a source you are legally allowed to access. Viewo cannot help you find or obtain playlists.</p>
       </details>
       <details>
-	<summary>How does iCloud sync work?</summary>
-	<p>iCloud playlist sync is planned as an optional Viewo Pro feature. Enable it in Settings → Sync. Playlist metadata syncs through your private iCloud account; imported files stay on your device. You need to be signed in to iCloud and have iCloud Drive/key-value storage available.</p>
+	<summary data-i18n="q5">How does iCloud sync work?</summary>
+	<p data-i18n="a5">iCloud playlist sync is planned as an optional Viewo Pro feature. Enable it in Settings → Sync. Playlist metadata syncs through your private iCloud account; imported files stay on your device. You need to be signed in to iCloud and have iCloud Drive/key-value storage available.</p>
       </details>
       <details>
-	<summary>How do I remove my data?</summary>
-	<p>Delete individual lists in the app, clear the app's data, or uninstall Viewo. If you enabled iCloud sync, turn it off and remove the app's iCloud data through your Apple ID settings. See the <a href="../privacy/">Privacy Policy</a> for details.</p>
+	<summary data-i18n="q6">How do I remove my data?</summary>
+	<p data-i18n="a6">Delete individual lists in the app, clear the app's data, or uninstall Viewo. If you enabled iCloud sync, turn it off and remove the app's iCloud data through your Apple ID settings. See the <a href="../privacy/">Privacy Policy</a> for details.</p>
       </details>
       <details>
-	<summary>Is there a beta or TestFlight build?</summary>
-	<p>Beta invitations are managed through TestFlight. If you were invited, install the TestFlight app from Apple and accept the invitation. TestFlight availability may change during development.</p>
+	<summary data-i18n="q7">Is there a beta or TestFlight build?</summary>
+	<p data-i18n="a7">Beta invitations are managed through TestFlight. If you were invited, install the TestFlight app from Apple and accept the invitation. TestFlight availability may change during development.</p>
       </details>
     </section>
 
     <section id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact support</h2>
-      <p>Tell us your device model, system version, Viewo version, and what happened. Leave out passwords, private playlist URLs, and payment details.</p>
+      <h2 id="contact-heading" data-i18n="supTopicContact">Contact support</h2>
+      <p data-i18n="contactCopy">Tell us your device model, system version, Viewo version, and what happened. Leave out passwords, private playlist URLs, and payment details.</p>
       <form id="contact-form" class="contact-form" data-app="viewo" method="post">
   <div class="contact-row">
     <label><span data-i18n="formName">Name</span><input name="name" autocomplete="name" maxlength="100" required></label>
@@ -216,18 +228,18 @@
   <p class="contact-status" role="status" aria-live="polite"></p>
   <noscript><p class="contact-note" data-i18n="formNoScript">JavaScript is required for this form.</p></noscript>
 </form>
-      <p>We usually reply in English within a few business days.</p>
+      <p data-i18n="replyNote">We usually reply in English within a few business days.</p>
     </section>
 
-    <h2>Privacy</h2>
-    <p>
+    <h2 data-i18n="navPrivacy">Privacy</h2>
+    <p data-i18n="supPrivacy">
       Viewo has no accounts, no advertising, and no analytics operated by the developer.
       On iPhone and iPad, Google's casting component may collect diagnostic data. Read the
       <a href="../privacy/">Privacy Policy</a> for the full details.
     </p>
 
-    <h2>Licenses</h2>
-    <p>
+    <h2 data-i18n="navLicenses">Licenses</h2>
+    <p data-i18n="supLicenses">
       Viewo includes VLCKit under the LGPL-2.1-or-later and, on iPhone and iPad, the
       Google Cast SDK. See the
       <a href="../licenses/">Licenses</a> page for third-party notices and the complete
@@ -238,19 +250,16 @@
   <footer class="footer">
     <div class="wrap footer__inner">
       <div class="footer__brand">
-        <img class="brand__logo" src="../assets/img/logo-dark-background.svg" alt="Viewo" width="585" height="153" />
+        <img class="brand__logo logo-on-dark" src="../assets/img/logo-dark-background.svg" alt="Viewo" width="585" height="153" />
+        <img class="brand__logo logo-on-light" src="../assets/img/logo-light-background.svg" alt="Viewo" width="585" height="153" />
       </div>
-      <p class="footer__disclaimer">
-        Viewo is a client application only. It ships with no content, subscriptions, or
-        playlists. You are responsible for ensuring that any source you add is legal in your
-        jurisdiction and that you have permission to access it.
-      </p>
+      <p class="footer__disclaimer" data-i18n="footerDisclaimer">Viewo is a client application only. It ships with no content, subscriptions, or playlists. You are responsible for ensuring that any source you add is legal in your jurisdiction and that you have permission to access it.</p>
       <p class="footer__meta">
-        © 2026 Eduardo Luis de Medeiros. All rights reserved.
-        <a href="../privacy/">Privacy</a> ·
-        <a href="../support/">Support</a> ·
-        <a href="../licenses/">Licenses</a> ·
-        <a href="#contact-form">Contact</a>
+        © <span id="year">2026</span> Eduardo Luis de Medeiros. <span data-i18n="footerRights">All rights reserved.</span>
+        <a href="../privacy/" data-i18n="navPrivacy">Privacy</a> ·
+        <a href="../support/" data-i18n="navSupport">Support</a> ·
+        <a href="../licenses/" data-i18n="navLicenses">Licenses</a> ·
+        <a href="#contact-form" data-i18n="footerContact">Contact</a>
       </p>
     </div>
   </footer>

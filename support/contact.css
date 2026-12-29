@@ -2,7 +2,7 @@
   --form-surface: var(--surface);
   --form-border: var(--border-strong);
   --form-accent: var(--accent-bright);
-  --form-on-accent: #10121b;
+  --form-on-accent: var(--bg);
   --form-muted: var(--text-dim);
   display:grid; gap:16px; max-width:100%; margin:24px 0; padding:clamp(16px,4vw,26px);
   border:1px solid var(--form-border); border-radius:20px; background:var(--form-surface);
