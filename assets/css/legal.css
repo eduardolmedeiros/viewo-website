@@ -204,7 +204,7 @@
   position: absolute;
   z-index: -1;
   inset: 0 -18px;
-  background: radial-gradient(ellipse 32% 42% at 68% 42%, #274a74, transparent 100%);
+  background: radial-gradient(ellipse 32% 42% at 68% 42%, var(--glow-2), transparent 100%);
   pointer-events: none;
 }
 
@@ -213,13 +213,13 @@
   overflow: hidden;
   border: 1px solid var(--glass-rim);
   border-radius: 24px;
-  background: linear-gradient(145deg, #1d2c41, var(--glass) 62%);
+  background: var(--surface);
   box-shadow: var(--glass-sheen), var(--glass-shadow);
 }
 
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .comparison {
-    background: linear-gradient(140deg, #a7c7f11c, #10121b88 50%), #111b2b88;
+    background: linear-gradient(140deg, var(--accent-soft), transparent 50%), var(--glass);
     -webkit-backdrop-filter: blur(22px) saturate(130%);
     backdrop-filter: blur(22px) saturate(130%);
   }
@@ -238,7 +238,7 @@
 }
 
 .pro-column {
-  background: linear-gradient(#8cbfff24, #8cbfff0e);
+  background: linear-gradient(var(--accent-soft), transparent);
 }
 
 .comparison :is(th, td) {
@@ -257,32 +257,32 @@
   padding-block: 22px;
   font-size: 1.1rem;
   font-weight: 650;
-  background: linear-gradient(#ffffff0c, transparent);
+  background: linear-gradient(var(--accent-soft), transparent);
 }
 
 .comparison .pro-label {
   margin-left: 2px;
   padding: 3px 9px;
-  background: #c2dcff;
-  color: #122541;
+  background: var(--accent-bright);
+  color: var(--bg);
   font-size: 0.8em;
   vertical-align: 1px;
 }
 
 .comparison tbody tr + tr > * {
-  border-top: 1px solid #a7c7f117;
+  border-top: 1px solid var(--border);
 }
 
 .comparison .category th {
   padding-block: 12px;
-  background: #080f1c66;
+  background: var(--bg-soft);
   color: var(--accent-bright);
   font-weight: 650;
   font-size: 0.88rem;
 }
 
 .comparison tbody tr:not(.category):hover {
-  background: #a7c7f10b;
+  background: var(--accent-soft);
 }
 
 .availability {
@@ -301,8 +301,8 @@
 
 .availability.yes {
   border-radius: 50%;
-  color: #bcdaff;
-  background: #8cbfff24;
+  color: var(--accent-bright);
+  background: var(--accent-soft);
 }
 
 .yes::after {
@@ -313,8 +313,8 @@
 }
 
 td:last-child .yes {
-  color: #142944;
-  background: #b6d6ff;
+  color: var(--bg);
+  background: var(--accent-bright);
 }
 
 .availability.no {
